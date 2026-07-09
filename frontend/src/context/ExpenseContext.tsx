@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
-import type { Transaction, Category, Budget, ExpenseState, SavingsGoal, Bill } from '../types';
+import type { Transaction, Category, Budget, ExpenseState, SavingsGoal } from '../types';
 import { 
   defaultCategories, 
   defaultBudgets, 
