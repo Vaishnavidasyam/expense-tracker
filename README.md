@@ -174,22 +174,7 @@ The app currently has a single user role:
 
 There is no admin role implemented yet. Family group sharing is defined in the database schema (FamilyGroup model) but is not fully built out in the UI.
 
-## Screenshots
-
-*(Add screenshots here)*
-
-| Page | Screenshot |
-|------|-----------|
-| Landing Page | `[Insert screenshot]` |
-| Dashboard | `[Insert screenshot]` |
-| Transactions | `[Insert screenshot]` |
-| Budgets | `[Insert screenshot]` |
-| Savings Goals | `[Insert screenshot]` |
-| Analytics | `[Insert screenshot]` |
-| AI Insights | `[Insert screenshot]` |
-| Receipt Scanner | `[Insert screenshot]` |
-| Reports | `[Insert screenshot]` |
-| Settings | `[Insert screenshot]` |
+ 
 
 ## Future Improvements
 
