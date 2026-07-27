@@ -187,6 +187,8 @@ There is no admin role implemented yet. Family group sharing is defined in the d
 - Expense splitting between users
 - Dark mode improvements and more theme options
 
+  [![Deployed with Vercel](https://vercel.com/button)](https://expense-tracker-seven-blond-34.vercel.app/)
+
 ## Author
 
 Author information is not specified in this project. If you built this project, add your name here.
